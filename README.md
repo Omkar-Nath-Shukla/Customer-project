@@ -15,9 +15,10 @@ This project demonstrates data cleaning, transformation, and analysis workflows 
 ## Requirements
 
 - Python 3.x
-- Jupyter Notebook
+- Google Collab Notebook
 - pandas
 - SQL
+- Power BI
 
 ## Installation
 
